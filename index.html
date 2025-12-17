@@ -1,14 +1,109 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <meta charset="utf-8">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Change Calculator</title>
+
+    <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
-    <!-- Write your markup here -->
+    <main class="app">
+      <header class="app_header">
 
-    <!-- Don't forget to add your <script> tag here -->
+        <h1>Change Calculator</h1>
+      </header>
 
+      <section class="card">
+   
+        <label class="field"> 
+          <span>Total Amount Due</span>
+          <input
+            id="totalAmount"
+            type="text"
+            inputmode="decimal"
+            placeholder="e.g. 12.34"
+          />
+        </label>
+
+        <label class="field">
+          <span>Amount Tendered</span>
+          <input
+            id="amountTendered"
+            type="text"
+            inputmode="decimal"
+            placeholder="e.g. 20.00"
+          />
+        </label>
+
+        <button id="calculateBtn" type="button" class="btn">
+          Calculate Change
+        </button>
+
+        <div class="result">
+          <h2>Change Due</h2>
+          <p class="big" id="changeOwed">$0.00</p>
+
+          <div class="grid">
+            <div class="pill">
+              <div class="pill_label">Dollars</div>
+              <div class="pill_value" id="dollars">0</div>
+            </div>
+
+            <div class="pill">
+              <div class="pill_label">Quarters</div>
+              <div class="pill_value" id="quarters">0</div>
+            </div>
+
+            <div class="pill">
+              <div class="pill_label">Dimes</div>
+              <div class="pill_value" id="dimes">0</div>
+            </div>
+
+            <div class="pill">
+              <div class="pill_label">Nickels</div>
+              <div class="pill_value" id="nickels">0</div>
+            </div>
+
+            <div class="pill">
+              <div class="pill_label">Pennies</div>
+              <div class="pill_value" id="pennies">0</div>
+            </div>
+          </div>
+
+          <div class="money_visuals">
+            <div class="money_row">
+              <div class="money_row_label">Dollars</div>
+              <div class="money_row_imgs" id="dollarsImgs"></div>
+            </div>
+
+            <div class="money_row">
+              <div class="money_row_label">Quarters</div>
+              <div class="money_row_imgs" id="quartersImgs"></div>
+            </div>
+
+            <div class="money_row">
+              <div class="money_row_label">Dimes</div>
+              <div class="money_row_imgs" id="dimesImgs"></div>
+            </div>
+
+            <div class="money_row">
+              <div class="money_row_label">Nickels</div>
+              <div class="money_row_imgs" id="nickelsImgs"></div>
+            </div>
+
+            <div class="money_row">
+              <div class="money_row_label">Pennies</div>
+              <div class="money_row_imgs" id="penniesImgs"></div>
+            </div>
+          </div>
+
+          <p class="error" id="errorMsg" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
   </body>
 </html>
